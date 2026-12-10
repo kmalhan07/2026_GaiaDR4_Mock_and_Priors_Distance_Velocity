@@ -1,6 +1,6 @@
 """
 >> To bulk download Gaia DR4 mock catalogue from GAVO 
->> Malhan & Bailer-Jones (2027)
+>> Malhan & Bailer-Jones (2026/2027)
 
 >> See GAVO: https://dc.g-vo.org/browse/dr4mock/q
 >> See GAVO: http://dc.g-vo.org/dr4mock/q/dl/static/
@@ -12,7 +12,7 @@ wget --user=ari --password=ari -r --no-parent http://dc.g-vo.org/dr4mock/q/dl/st
 
 To run:
 -------
-python3 p01m_download_GDR4mock_from_GAVO.py
+python3 p01m_to_bulk_download_GDR4mock_from_GAVO.py
 
 
 Time taken:
