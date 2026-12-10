@@ -2,6 +2,7 @@
 >> To bulk download Gaia DR4 mock catalogue from GAVO 
 >> Malhan & Bailer-Jones (2026/2027)
 
+>> See GAVO: https://dc.g-vo.org/GaiaDR4mock
 >> See GAVO: https://dc.g-vo.org/browse/dr4mock/q
 >> See GAVO: http://dc.g-vo.org/dr4mock/q/dl/static/
 
