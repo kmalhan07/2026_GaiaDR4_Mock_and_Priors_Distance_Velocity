@@ -4,7 +4,7 @@
 <br>
 
 This repository provides certain data products based on:
-- **Paper:** Malhan & Bailer-Jones (2027)
+- **Paper:** Malhan & Bailer-Jones (2026/2027)
 - **arXiv:** 
 
 <br>
