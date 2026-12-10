@@ -13,11 +13,13 @@ This repository provides certain data products based on:
 
 - `_read_me.pdf`: Provides the description of this catalogue
 
-- `p01m_to_bulk_download_GDR4mock_from_GAVO.py`: Lets you bulk download the catalogue from GAVO [https://dc.g-vo.org/GaiaDR4mock] [https://dc.g-vo.org/browse/dr4mock/q] [http://dc.g-vo.org/dr4mock/q/dl/static/]. 
+- `p01m_to_bulk_download_GDR4mock_from_GAVO.py`: To bulk download the catalogue from GAVO [https://dc.g-vo.org/GaiaDR4mock] [https://dc.g-vo.org/browse/dr4mock/q] [http://dc.g-vo.org/dr4mock/q/dl/static/]. 
 
-- `To download a few .fits files from GAVO`: provides steps to download a few GaiaDR4-mock .fits files from GAVO
+- `p01n_to_download_GDR4mock_from_GAVO.txt`: To download a few .fits files from GAVO
+
+- `p01o_to_ADQL_download_GDR4mock_from_GAVO.ipynb`: To ADQL query from GAVO
   
-- `zFig01.png`: provides overview of the catalogue (this figure corresponds to Fig. 3 of the above mentioned paper)
+- `zFig01.png`: This figure is taken from the above mentioned paper
 
 
 <br>
