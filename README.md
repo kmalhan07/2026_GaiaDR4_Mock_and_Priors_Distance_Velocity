@@ -18,6 +18,8 @@ This repository provides certain data products based on:
 - `p01n_to_download_GDR4mock_from_GAVO.txt`: To download a few .fits files from GAVO
 
 - `p01o_to_ADQL_download_GDR4mock_from_GAVO.ipynb`: To ADQL query from GAVO
+
+- `p01p_to_pyVO_download_GDR4mock.ipynb`: To use pyVO 
   
 - `zFig01.png`: This figure is taken from the above mentioned paper
 
